@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title>Ayemidara's Birthday Website</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+    </head>
+
+    <body>
+        <section class="header">
+        <nav>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">PHOTO ALBUM</a></li>
+                    <li><a href="">BIRTHDAY WISH</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <div class="text-box">
+            <h1>HAPPY BIRTHDAY AYEMIDARA!!!</h1>
+            <p>On this day 25years ago, God graced the Earth with a soul as precious and as beautiful as yours, <br> to not only light up the world but to light up my world as well.</p>
+        </div>
+
+        </section>
+
+        <!----About Menu---->
+        <section class="ABOUT">
+            <header>ABOUT AYEMIDARA</header>
+            <p>Born 25/09/2000, Awoniyi Ayemidara Boluwatife is a charismatic and successful young man. <br> Although he pioneers a new decade with his peers, his immunization is recorded in a 1990 print edition immunization card. <br> His best meal is Eba, he used to like bread a lot too, but time as changed the man. <br> He is resilient, charming, has the cutest smile and his love interest is a shortie.</p>
+
+        </section>
+
+        <!----Description----->
+        <section  class="PhotoBooth">
+            <h1>PHOTO ALBUM</h1>
+            <p>Here are some of my favorite pictures of Ayemidara</p>
+
+            <div class="row">
+                <div class="PhotoBooth-col">
+                    <img src="image/pictureDarra.jpg">
+                    <div class="layer">
+                        <h3>CHILL LOOK</h3>
+                    </div>
+                </div>    
+            </div>
+            <div class="row">
+                <div class="PhotoBooth-col">
+                    <img src="image/throwback.jpg">
+                    <div class="layer">
+                        <h3>SMILING FACE</h3>
+                    </div>
+                </div>    
+            </div>
+            <div class="row">
+                <div class="PhotoBooth-col">
+                    <img src="image/yankee.jpg">
+                    <div class="layer">
+                        <h3>SHADES ON</h3>
+                    </div>
+                </div>    
+            </div>
+        </section>
+
+        <!----Birthday Wish---->
+        <section class="BirthdayWish">
+            <h1>BIRTHDAY WISH</h1>
+            <h4>Over the years, you have always had a radiant smile on your face, <br> the type that lights up every room you are in, hence I wish you endless <br> reasons to keep smiling.<br> <br> I am manifesting a joy that knows no bound for you, <br> as well as outstanding success. <br><br> When you call on one, a thousand shall rise to your upliftment. <br> You will never do life alone, God will make men rise for your support.<br> <br> Every soil you step upon shall bring forth good fruits <br> Dara kep smiling, keep shining, keep growing, keep soaring.<br> <br> With Love Eli.</h4>
+        </section>
+
+
+
+        <!-----JavaScript for Toggle Menu----->
+        <script>
+            var navLinks = document.getElementById("navLinks");
+            function showMenu() {
+                navLinks.style.right = "0";
+            }
+            function hideMenu() {
+                navLinks.style.right = "-200px";
+            }
+        </script>
+    </body>
+</html>
